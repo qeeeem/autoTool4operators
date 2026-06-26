@@ -1,0 +1,94 @@
+[
+  {
+    "platform": "zhihu",
+    "step": "hotlist",
+    "role": "list",
+    "docId": "262614075e0",
+    "path": "/api/v1/zhihu/web/fetch_hot_list",
+    "pathCandidates": [
+      "/api/v1/zhihu/web/fetch_hot_list"
+    ],
+    "params": [],
+    "source": "parsed(待核对)"
+  },
+  {
+    "platform": "zhihu",
+    "step": "question_answers",
+    "role": "detail",
+    "docId": "350606794e0",
+    "path": "/api/v1/zhihu/web/fetch_question_answers",
+    "pathCandidates": [
+      "/api/v1/zhihu/web/fetch_question_answers"
+    ],
+    "params": [],
+    "source": "parsed(待核对)"
+  },
+  {
+    "platform": "zhihu",
+    "step": "article_search_v3",
+    "role": "search",
+    "docId": "262614077e0",
+    "path": "/api/v1/zhihu/web/fetch_article_search_v3",
+    "pathCandidates": [
+      "/api/v1/zhihu/web/fetch_article_search_v3"
+    ],
+    "params": [],
+    "source": "parsed(待核对)"
+  },
+  {
+    "platform": "weibo",
+    "step": "hot_search_50",
+    "role": "list",
+    "docId": "381269421e0",
+    "path": "/api/v1/weibo/web_v2/fetch_hot_search_summary",
+    "pathCandidates": [
+      "/api/v1/weibo/web_v2/fetch_hot_search_summary"
+    ],
+    "params": [],
+    "source": "parsed(待核对)"
+  },
+  {
+    "platform": "weibo",
+    "step": "search_weibo",
+    "role": "search",
+    "docId": "381269400e0",
+    "path": "/api/v1/weibo/web/fetch_search",
+    "pathCandidates": [
+      "/api/v1/weibo/web/fetch_search"
+    ],
+    "params": [],
+    "source": "parsed(待核对)"
+  },
+  {
+    "platform": "weibo",
+    "step": "post_detail",
+    "role": "detail",
+    "docId": "381269397e0",
+    "path": "/api/v1/weibo/web/fetch_post_detail",
+    "pathCandidates": [
+      "/api/v1/weibo/web/fetch_post_detail"
+    ],
+    "params": [],
+    "source": "parsed(待核对)"
+  },
+  {
+    "platform": "toutiao",
+    "step": "article_info",
+    "role": "detail",
+    "docId": "246997250e0",
+    "path": "/api/v1/toutiao/web/get_article_info",
+    "pathCandidates": [
+      "/api/v1/toutiao/web/get_article_info"
+    ],
+    "params": [],
+    "source": "parsed(待核对)"
+  },
+  {
+    "platform": "xiaohongshu",
+    "step": "search_notes",
+    "role": "search",
+    "docId": "",
+    "path": "/api/v1/xiaohongshu/app_v2/search_notes",
+    "source": "known(现有adapter已核对)"
+  }
+]

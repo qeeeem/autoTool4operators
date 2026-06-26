@@ -1,0 +1,20 @@
+appId: com.yunying.auto
+productName: YunyingAuto
+directories:
+  output: release
+files:
+  - out/**/*
+  - package.json
+# better-sqlite3 的原生 .node 文件不能打进 asar，需解包
+asarUnpack:
+  - "**/*.node"
+# 企微自动化 sidecar 随安装包附带
+extraResources:
+  - from: sidecar
+    to: sidecar
+win:
+  target: nsis
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true

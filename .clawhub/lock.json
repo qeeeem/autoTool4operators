@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "rednote-viral-writer": {
+      "version": "1.0.0",
+      "installedAt": 1782202028103
+    },
+    "xhs-post-factory": {
+      "version": "1.0.0",
+      "installedAt": 1782202034765
+    },
+    "copywriting-zh-pro": {
+      "version": "0.1.1",
+      "installedAt": 1782202041017
+    }
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+out/
+dist/
+*.log
+.DS_Store
+
+# 本地运行时数据（SQLite、导入投递目录、用户素材副本）
+/data/*.db
+/data/inbox/
+
+# 打包产物
+release/

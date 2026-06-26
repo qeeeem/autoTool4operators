@@ -1,0 +1,34 @@
+[
+  {
+    "platform": "zhihu",
+    "step": "question_answers",
+    "path": "/api/v1/zhihu/web/fetch_question_answers",
+    "query": {
+      "limit": "5",
+      "question_id": "2052352706862388110"
+    },
+    "httpStatus": 200,
+    "bizCode": 200,
+    "bizMsg": "请求成功，本次请求将被计费。",
+    "arrayLen": 5,
+    "firstKeys": [
+      "type",
+      "target_type",
+      "target",
+      "skip_count",
+      "position",
+      "cursor",
+      "is_jump_native"
+    ],
+    "contentLen": 0,
+    "contentSample": "",
+    "firstTime": "2026-06-22T07:34:39.000Z",
+    "timeSpread": [
+      "2026-06-22T07:34:39.000Z",
+      "2026-06-22T07:18:17.000Z",
+      "2026-06-22T06:44:01.000Z",
+      "2026-06-22T09:55:12.000Z",
+      "2026-06-22T11:50:29.000Z"
+    ]
+  }
+]
